@@ -83,7 +83,9 @@ dist
 
 # Gatsby files
 .cache/
-public
+# Gatsby files
+.cache/
+dist/public
 
 # Storybook build outputs
 .out
